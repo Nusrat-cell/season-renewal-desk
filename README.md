@@ -19,10 +19,8 @@ Everything in `data/` is made up (five customers, seven events).
 
 All the limits live in `srd/rules.py`.
 
-## What worked and what did not
+## Choices and limits
 
-The first version marked a customer as quiet after 45 days without a login no matter what. That was noise: a festival in winter has nothing to log in for. Now it only counts when the renewal is open or has not started.
+A missing login only counts as a reason when the renewal talk is open or has not started. A festival in winter has nothing to log in for, so a plain "45 days without login" rule would put it on the list for no reason. Amber and red for setup start at 14 and 7 days, and an event 15 days out with steps missing is still green, because nobody needs a chase that early.
 
-The setup colour was the other fix. I had amber start at 28 days and the whole list went amber on day one. Fifteen days out with steps missing is now still green, because nobody needs a chase yet.
-
-What it cannot do: it does not know the real mood of a customer. A customer with no reasons on the list can still be unhappy, so the call matters more than the score.
+What it cannot do: it does not know how a customer feels. A customer with no reasons on the list can still be unhappy, so the call matters more than the score. The limits in `srd/rules.py` are my guesses and should be set from real data.
