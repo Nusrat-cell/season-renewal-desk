@@ -1,0 +1,6 @@
+id,name,type,contact_name,contact_email,marketing_ok
+c1,Nordlys Festival,festival,Sofie Lund,sofie@nordlys.example,yes
+c2,Aarhus Hockey Club,sports club,Mads Perrin,mads@ahc.example,yes
+c3,Havnen Live,venue,Karen Holm,karen@havnenlive.example,no
+c4,Brewhouse Sponsors,brand,Jonas Eg,jonas@brewhouse.example,yes
+c5,Kystbyen Marathon,sports event,Lena Roth,lena@kystbyen.example,yes

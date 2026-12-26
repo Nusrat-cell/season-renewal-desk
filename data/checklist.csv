@@ -1,0 +1,16 @@
+event_id,step,done
+e5,event_page,yes
+e5,rights_text,yes
+e5,qr_placed,yes
+e5,test_upload,no
+e5,sponsor_brief,no
+e6,event_page,yes
+e6,rights_text,yes
+e6,qr_placed,no
+e6,test_upload,no
+e6,sponsor_brief,no
+e7,event_page,yes
+e7,rights_text,yes
+e7,qr_placed,yes
+e7,test_upload,yes
+e7,sponsor_brief,yes

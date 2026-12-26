@@ -1,0 +1,6 @@
+id,customer_id,date,tag,answered
+1,c2,2026-12-13,rights_question,no
+2,c1,2026-12-21,export_format,yes
+3,c3,2026-12-10,low_uploads,no
+4,c2,2026-12-18,export_format,yes
+5,c4,2026-12-22,sponsor_report,no

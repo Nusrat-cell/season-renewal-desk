@@ -1,0 +1,5 @@
+event_id,invites_sent,contributors,clips,cleared_clips,collections_published
+e1,18000,820,2400,2390,6
+e2,3200,60,90,90,1
+e3,3500,210,520,505,2
+e4,900,4,5,5,0

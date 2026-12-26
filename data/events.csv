@@ -1,0 +1,8 @@
+event_id,customer_id,name,start,end,expected_attendees
+e1,c1,Nordlys Summer 2026,2026-07-09,2026-07-12,18000
+e2,c2,AHC Season Opener,2026-10-03,2026-10-03,3200
+e3,c2,AHC Derby,2026-12-12,2026-12-12,3500
+e4,c3,Havnen Winter Night,2026-12-19,2026-12-19,900
+e5,c4,Brewhouse Launch Party,2026-12-30,2026-12-30,600
+e6,c5,Kystbyen Spring Run,2027-01-10,2027-01-10,4000
+e7,c1,Nordlys Winter Sessions,2027-01-16,2027-01-17,2500

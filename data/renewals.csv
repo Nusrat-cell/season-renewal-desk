@@ -1,0 +1,6 @@
+customer_id,season_label,next_season_start,status
+c1,Summer 2027,2027-07-08,none
+c2,Season 2027,2027-02-20,none
+c3,Winter 2027,2027-02-05,discussing
+c4,Autumn 2027,2027-09-01,none
+c5,Spring 2027,2027-03-15,renewed
